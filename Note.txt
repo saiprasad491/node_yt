@@ -1,0 +1,66 @@
+  =======================#01   Procademy ==========================
+  Node Js is a JavaScript runtime, built on Google's V8 engine.
+            JavaScript engine
+  firefox   spidermonkey
+    Node Js is a single threaded, event driven & non-nlocking
+    Perfect for building fast & scalable, data intensive application
+    Many top companies like Netflix, Uber, Paypal, Ebay uses Node Js
+    Same Technology across entire stack
+    Huge library of open source packages are available
+    There is a huge active community of node js developers
+  =======================#02   Procademy ==========================
+  >node
+  Welcome to Node.js v18.20.8.
+  Type ".help" for more information.
+  > 2 + 2
+  4
+  > console.log('hello world!');
+  hello world!
+  undefined
+  =======================#03   Procademy ==========================
+  Read => Read user input
+  Eval => Evaluate user input
+  Print => Print or Output the result
+  Loop => Return and wait for new input
+  REPL is an environment which allows us to execute JavaScript or node js code.
+  In REPL '_' is a special variable which stores the value of previous expression.
+  > 20 + 10
+  30
+  > _
+  30
+  > _ - 10
+  20
+  > _
+  20
+  Output:
+  >node app.js
+  Hello from Node Js!
+  const readline = require("readline");
+  const rl = readline.createInterface({
+    input: process.stdin,
+    output: process.stdout
+  });
+  rl.question("What is your name? ", (name) => {
+    console.log(`Hello, ${name}!`);
+    rl.close();
+  });
+  rl.on("close", () => {
+    console.log("Goodbye! Interface closed.");
+    process.exit(0);
+  });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
